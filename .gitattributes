@@ -1,21 +1,8 @@
-
-· text=auto eol=lf
-  *.md text
-  *.php text
-  *.json text
-  /.gitignore export-ignore
-  /.gitattributes export-ignore
-  /tests export-ignore
-  /phpunit.xml export-ignore
-  EOF
-
-==================== 4. ពិនិត្យ .gitignore ====================
-
-cat > .gitignore << 'EOF'
-/vendor/
-composer.lock
-.phpunit.result.cache
-.idea/
-.vscode/
-*.log
-.DS_Store
+* text=auto eol=lf
+*.md text
+*.php text
+*.json text
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/tests export-ignore
+/phpunit.xml export-ignore
